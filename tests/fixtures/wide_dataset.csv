@@ -1,0 +1,3 @@
+very_long_identifier_column_name,another_long_column_name,region_name,product_description,metric_one,metric_two,metric_three,metric_four,metric_five,notes_with_long_values
+1001,Alpha,North,Premium product with a long description,10,20,30,40,50,This is intentionally long cell content for overflow testing.
+1002,Beta,South,Standard product with a long description,11,21,31,41,51,Another intentionally long cell content for overflow testing.

@@ -1,0 +1,14 @@
+date,region,product,revenue,orders,customer_satisfaction
+2025-01-01,North,Alpha,18200,142,4.2
+2025-01-15,South,Beta,15100,118,3.9
+2025-02-01,East,Alpha,21900,165,4.4
+2025-02-15,West,Gamma,12750,96,3.7
+2025-03-01,North,Beta,23800,176,4.5
+2025-03-15,South,Gamma,16900,126,4.0
+2025-04-01,East,Beta,26400,192,4.6
+2025-04-15,West,Alpha,20300,153,4.1
+2025-05-01,North,Gamma,24700,181,4.3
+2025-05-15,South,Alpha,22600,169,4.2
+2025-06-01,East,Gamma,28100,205,4.7
+2025-06-15,West,Beta,21600,161,4.0
+
