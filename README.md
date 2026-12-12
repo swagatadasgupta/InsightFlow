@@ -1,6 +1,6 @@
 # InsightFlow
 
-**GEN Academy — Week 1: Data Analysis with Vibe Coding**
+**Interactive Data Analytics and Visualization Platform**
 
 InsightFlow is a Streamlit application for exploring CSV datasets without writing code. It combines automated profiling, interactive filters, visual analysis, data-quality checks, and deterministic data-driven insights in one lightweight dashboard.
 
