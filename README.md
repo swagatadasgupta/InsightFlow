@@ -19,7 +19,7 @@ CSV analysis often requires users to write repetitive code before they can under
 
 - CSV upload with validation and friendly error messages.
 - Empty initial state with clear upload instructions; sample data is not loaded automatically.
-- Synthetic sample dataset at [`data/sample_data.csv`](data/sample_data.csv).
+- Synthetic sample dataset at [`data/insightflow_test_expenses.csv`](data/insightflow_test_expenses.csv).
 - Automatic detection of numerical, categorical, and date-like columns.
 - Dataset preview and descriptive statistics.
 - Data-quality checks for missing values and duplicate records.
